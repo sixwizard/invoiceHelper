@@ -1,0 +1,7 @@
+node_modules/
+*.csv
+2026-*/
+output/
+.DS_Store
+test.js
+test.mjs
